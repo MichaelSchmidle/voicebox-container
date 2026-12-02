@@ -10,6 +10,8 @@ The [exact-registry-digest evidence and independent publication approval](https:
 
 Requires an ARM64 Docker host, NVIDIA GPU/driver and NVIDIA Container Toolkit for GPU use. Python 3.12, torch/torchaudio 2.10.0 CUDA 13 and base digests are pinned. The build downloads upstream source and dependencies; model weights are downloaded at runtime, not distributed in the image.
 
+**Voicebox 0.7.0 engine limitation:** The upstream UI can offer OmniVoice, but this image does not include that engine. Select a different engine; Qwen CustomVoice is the reference path for GPU validation.
+
 ```sh
 docker build -t voicebox-container:local .
 docker run --rm --gpus all --name voicebox-test \
